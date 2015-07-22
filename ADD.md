@@ -42,22 +42,19 @@ Table view of scheduled alerts and their status
 
 ## MVP Milestones
 - Week 1 (13 July - 17 July)  
--- Set up data models  
-Drafted on paper  
--- Set up storyboard views  
-Almost done except for last view which won't show (probably something to do with segue, should fix today)  
--- Add background region mapping  
-Working on it
+-- Set up data models --> Done (how do I use checkboxes on this??)
+-- Set up storyboard views --> Done  
 - Week 2 (20 July - 24 July)  
--- Set up data models in xcode  
--- Continue adding background region mapping  
--- Add background location pinpointing
+-- Set up data models in xcode --> Done  
+-- Access contact list --> Done  
+-- Continue adding background region mapping --> Read api on doing this  
+-- Add background location pinpointing --> Read api on doing this
 - Week 3 (27 July - 31 July)  
--- Test location identifying  
+-- Write functions to send trigger when arriving at destination  
 -- Authorize app to send texts  
 - Week 4 (3 August - 7 August)  
--- Access contact list  
--- Add cancel option  
+-- Add functionality for sending texts  
+-- Add cancel alert option  
 - Week 5 (10 August - 14 August)  
 -- Add status of alert/messaging system (table view)  
 -- Test on users
