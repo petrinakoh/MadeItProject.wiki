@@ -42,15 +42,15 @@ Table view of scheduled alerts and their status
 
 ## MVP Milestones
 - Week 1 (13 July - 17 July)  
--- Set up data models --> Done (how do I use checkboxes on this??)
--- Set up storyboard views --> Done  
+- [x] Set up data models
+- [x] Set up storyboard views  
 - Week 2 (20 July - 24 July)  
--- Set up data models in xcode --> Done  
--- Access contact list --> Done  
--- Continue adding background region mapping --> Read api on doing this  
--- Add background location pinpointing --> Read api on doing this
+- [x] Set up data models in xcode  
+- [x] Access contact list  
+- [x] Continue adding background region mapping  
+- [x] Add background location pinpointing
 - Week 3 (27 July - 31 July)  
--- Write functions to send trigger when arriving at destination  
+- [x] Write functions to send trigger when arriving at destination  
 -- Authorize app to send texts  
 - Week 4 (3 August - 7 August)  
 -- Add functionality for sending texts  
