@@ -50,11 +50,12 @@ Table view of scheduled alerts and their status
 - [x] Continue adding background region mapping  
 - [x] Add background location pinpointing
 - Week 3 (27 July - 31 July)  
-- [x] Write functions to send trigger when arriving at destination  
--- Authorize app to send texts  
+- [x] Write functions to send trigger when arriving at destination 
+- [x] Add functionality for sending texts  
 - Week 4 (3 August - 7 August)  
--- Add functionality for sending texts  
--- Add cancel alert option  
-- Week 5 (10 August - 14 August)  
--- Add status of alert/messaging system (table view)  
--- Test on users
+- [ ] Add on/off switch for alerts  
+- [ ] Add functions that only send messages when alert is on  
+- [ ] Add places autocomplete  
+- [ ] Check if location tracking is allowed when pressing 'save' or if any alerts are on  
+- Week 5 (10 August - 14 August)    
+- [ ] Test on users
